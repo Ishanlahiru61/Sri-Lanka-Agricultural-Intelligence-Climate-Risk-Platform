@@ -6,7 +6,7 @@ import pandas as pd
 import json
 from pathlib import Path
 
-# Important: ensure src/ is in the python path or run from root
+
 import sys
 import os
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
@@ -30,7 +30,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# Global engine instance to prevent reloading models
+
 engine = None
 
 @app.on_event("startup")
@@ -155,8 +155,6 @@ def get_geography_districts():
         ).to_dict(orient="index")
         stats = grouped
 
-    # We could augment geojson properties with stats here, or let frontend do it.
-    # Frontend merging is usually cleaner.
     return {
         "geojson": geojson,
         "historical_stats": stats
