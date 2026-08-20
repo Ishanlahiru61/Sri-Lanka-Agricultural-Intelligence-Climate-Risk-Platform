@@ -1,0 +1,14 @@
+Feature,Scientific_Relevance,Leakage,Redundancy,Availability,Recommendation
+district,Captures agro-climatic zone,NONE,NONE,Always,INCLUDE
+season,Maha/Yala climate dynamics differ,NONE,NONE,Always,INCLUDE
+year_numeric,Long-term trends,LOW (temporal),NONE,Always,OPTIONAL
+mean_temperature_c,Strong negative association,LOW,LOW,During-season,INCLUDE
+seasonal_rainfall_mm,Moderate nonlinear association,LOW,HIGH with rainy_days,During-season,INCLUDE
+rainfall_anomaly_percent,Captures climate shocks,LOW,MODERATE,During-season,INCLUDE
+temperature_anomaly_c,Temperature deviations,LOW,MODERATE,During-season,INCLUDE
+rainy_days,Precipitation distribution,LOW,HIGH with rainfall,During-season,OPTIONAL
+max_daily_rainfall_mm,Extreme event indicator,LOW,LOW,During-season,INCLUDE
+sown_total,Planted area,LOW,NONE,Early-season,OPTIONAL
+production_total,Directly encodes yield,HIGH,N/A,Post-harvest,REMOVE
+harvested_total,Post-harvest outcome,HIGH,N/A,Post-harvest,REMOVE
+harvest_efficiency,Post-harvest ratio,HIGH,N/A,Post-harvest,REMOVE

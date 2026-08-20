@@ -1,0 +1,4 @@
+Split,Years,Rows,Districts,Maha,Yala
+Train,1983-2012,1280,25,655,625
+Validation,2013-2018,274,24,139,135
+Test,2019-2025,270,23,112,158

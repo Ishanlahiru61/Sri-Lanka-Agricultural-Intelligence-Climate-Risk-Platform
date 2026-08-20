@@ -1,0 +1,9 @@
+Test,Result,Status
+Model loading,Models loaded successfully,PASS
+Feature contract,Both contracts saved,PASS
+Leakage check,Clean,PASS
+Reproducibility,"Mean diff=0.002555, Max=0.004964",PASS
+Input validation,All 8 edge cases handled,PASS
+Risk probability,Sum=1.0000,PASS
+Serialization,Diff=0.000000,PASS
+Edge cases,All 8 scenarios tested,PASS

@@ -1,0 +1,30 @@
+Variable,Relationship_to_Yield,Available_Before_Prediction,Leakage_Risk,Decision
+district,Identifier/temporal,Yes,NONE,KEEP
+season_year,Identifier/temporal,Yes,NONE,KEEP
+sown_major,Sown extent (known at planting),Yes (early season),LOW,KEEP
+sown_minor,Sown extent (known at planting),Yes (early season),LOW,KEEP
+sown_rainfed,Sown extent (known at planting),Yes (early season),LOW,KEEP
+sown_total,Sown extent (known at planting),Yes (early season),LOW,KEEP
+season,Identifier/temporal,Yes,NONE,KEEP
+harvested_total,Known only after harvest,No,HIGH,REMOVE
+production_total,production = yield * harvested_area (post-harvest),No,HIGH,REMOVE
+yield_total,IS the target,N/A,TARGET,TARGET
+seasonal_rainfall_mm,Climate predictor,Yes (during-season),LOW,KEEP
+mean_temperature_c,Climate predictor,Yes (during-season),LOW,KEEP
+mean_max_temperature_c,Climate predictor,Yes (during-season),LOW,KEEP
+mean_min_temperature_c,Climate predictor,Yes (during-season),LOW,KEEP
+max_daily_rainfall_mm,Climate predictor,Yes (during-season),LOW,KEEP
+rainy_days,Climate predictor,Yes (during-season),LOW,KEEP
+harvest_efficiency,harvested/sown ratio (post-harvest),No,HIGH,REMOVE
+harvest_loss_extent,sown - harvested (post-harvest),No,HIGH,REMOVE
+production_per_hectare,Derived from production (post-harvest),No,HIGH,REMOVE
+yield_outlier,Outlier flag,Depends,MEDIUM,INVESTIGATE
+rainfall_outlier,Outlier flag,Depends,MEDIUM,INVESTIGATE
+temperature_outlier,Outlier flag,Depends,MEDIUM,INVESTIGATE
+production_outlier,Outlier flag,Depends,MEDIUM,INVESTIGATE
+rainfall_anomaly_mm,Climate predictor,Yes (during-season),LOW,KEEP
+rainfall_anomaly_percent,Climate predictor,Yes (during-season),LOW,KEEP
+temperature_anomaly_c,Climate predictor,Yes (during-season),LOW,KEEP
+rainfall_deficit_flag,Climate flag,Yes (during-season),LOW,KEEP
+temperature_high_flag,Climate flag,Yes (during-season),LOW,KEEP
+year_numeric,Identifier/temporal,Yes,NONE,KEEP

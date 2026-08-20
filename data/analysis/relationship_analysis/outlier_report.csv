@@ -1,0 +1,9 @@
+Variable,Outliers,Percent
+yield_total,114,6.17
+seasonal_rainfall_mm,51,2.27
+mean_temperature_c,156,6.93
+max_daily_rainfall_mm,125,5.56
+rainy_days,0,0.0
+rainfall_anomaly_mm,146,6.49
+rainfall_anomaly_percent,38,1.69
+temperature_anomaly_c,49,2.18

@@ -1,0 +1,26 @@
+# Python Caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+.env
+
+# MacOS
+.DS_Store
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Tests & Logs
+.pytest_cache/
+logs/
+temp/
+.cache/

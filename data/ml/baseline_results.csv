@@ -1,0 +1,5 @@
+Baseline,MAE,RMSE,R2,MAPE,N
+Overall Mean,1051.1,1230.17,-0.8587,,274
+District Mean,909.15,1130.21,-0.5689,,274
+District+Season Mean,906.95,1122.09,-0.5465,,274
+Previous Year Yield,855.09,1049.87,-0.3538,,274

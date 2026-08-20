@@ -1,0 +1,42 @@
+[
+  {
+    "feature": "year_numeric",
+    "type": "numeric",
+    "required": true
+  },
+  {
+    "feature": "seasonal_rainfall_mm",
+    "type": "numeric",
+    "required": true
+  },
+  {
+    "feature": "mean_temperature_c",
+    "type": "numeric",
+    "required": true
+  },
+  {
+    "feature": "max_daily_rainfall_mm",
+    "type": "numeric",
+    "required": true
+  },
+  {
+    "feature": "rainfall_anomaly_percent",
+    "type": "numeric",
+    "required": true
+  },
+  {
+    "feature": "sown_total",
+    "type": "numeric",
+    "required": true
+  },
+  {
+    "feature": "district",
+    "type": "categorical",
+    "required": true
+  },
+  {
+    "feature": "season",
+    "type": "categorical",
+    "required": true
+  }
+]

@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-danger: #EF4444;
+  --color-info: #3B82F6;
+  --color-primary: #166534;
+  --color-surface: #F8FAFC;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-gray-900 antialiased font-sans;
+  }
+}

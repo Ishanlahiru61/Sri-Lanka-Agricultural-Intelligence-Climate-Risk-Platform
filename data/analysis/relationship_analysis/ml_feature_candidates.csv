@@ -1,0 +1,6 @@
+Variable,ML_Candidate,Reason
+seasonal_rainfall_mm,Investigate further,"Overall positive association, but highly nonlinear (peaks at ~800-1200mm then drops) and varies strongly by district."
+mean_temperature_c,Strong candidate,Consistent negative association with yield across most districts. Highly relevant for risk.
+rainy_days,Strong candidate,Often highly correlated with total rainfall but captures temporal distribution. Watch for multicollinearity.
+rainfall_anomaly_percent,Strong candidate,"Correlates well with yield shocks (anomalies), capturing extreme weather events."
+harvested_total,Weak candidate,Confounded with planted area. Do not use directly to predict yield per hectare.

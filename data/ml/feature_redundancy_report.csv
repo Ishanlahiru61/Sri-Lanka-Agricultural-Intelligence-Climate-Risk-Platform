@@ -1,0 +1,4 @@
+Feature_1,Feature_2,Pearson_r,Redundant
+seasonal_rainfall_mm,rainy_days,0.841,YES
+mean_temperature_c,mean_min_temperature_c,0.934,YES
+rainfall_anomaly_mm,rainfall_anomaly_percent,0.931,YES

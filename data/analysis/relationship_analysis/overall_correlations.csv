@@ -1,0 +1,12 @@
+Variable,Pearson,Spearman,Kendall,N
+harvested_total,0.35,0.476,0.329,1768
+sown_total,0.285,0.369,0.253,1799
+rainfall_anomaly_percent,0.141,0.147,0.099,1824
+rainfall_anomaly_mm,0.127,0.132,0.089,1824
+mean_temperature_c,-0.114,-0.116,-0.077,1824
+harvest_efficiency,0.087,0.114,0.078,1767
+max_daily_rainfall_mm,0.074,0.068,0.046,1824
+seasonal_rainfall_mm,0.084,0.051,0.035,1824
+harvest_loss_extent,0.083,0.04,0.028,1767
+rainy_days,0.085,0.039,0.027,1824
+temperature_anomaly_c,0.031,0.016,0.011,1824

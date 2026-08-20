@@ -1,0 +1,45 @@
+{
+  "models": [
+    {
+      "model_name": "PaddyYieldPredictor_v1",
+      "model_type": "RandomForestRegressor",
+      "target": "yield_total",
+      "feature_set": "District + Season + Year + Climate + Sown",
+      "training_period": "1983-2012",
+      "validation_period": "2013-2018",
+      "test_period": "2019-2025",
+      "test_metrics": {
+        "mae": 751.53,
+        "rmse": 930.33,
+        "r2": 0.26
+      },
+      "purpose": "Predict district-level paddy yield (kg/ha)",
+      "status": "APPROVED",
+      "limitations": [
+        "Performance varies by district",
+        "Does not account for irrigation interventions",
+        "Does not account for pest or disease events"
+      ]
+    },
+    {
+      "model_name": "ClimateRiskIndicator_v1",
+      "model_type": "LogisticRegression",
+      "target": "risk_label",
+      "feature_set": "District + Season + Climate Only",
+      "training_period": "1983-2012",
+      "validation_period": "2013-2018",
+      "test_period": "2019-2025",
+      "test_metrics": {
+        "severe_risk_pr_auc": 0.204
+      },
+      "purpose": "Early Warning Probability Indicator for climate-related yield shocks",
+      "status": "APPROVED_EARLY_WARNING",
+      "limitations": [
+        "Not a highly accurate deterministic classifier",
+        "Severe-risk PR-AUC is approximately 0.204",
+        "Has false positives due to missing irrigation data",
+        "Dashboard must display probability, not binary classification"
+      ]
+    }
+  ]
+}

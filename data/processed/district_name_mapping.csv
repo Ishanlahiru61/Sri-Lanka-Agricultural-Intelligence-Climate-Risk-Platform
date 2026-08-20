@@ -1,0 +1,31 @@
+original_name,normalized_name,category_type,action,reason
+Ampara,Ampara,DISTRICT,KEEP,Official District
+Anuradhapura,Anuradhapura,DISTRICT,KEEP,Official District
+Badulla,Badulla,DISTRICT,KEEP,Official District
+Batticaloa,Batticaloa,DISTRICT,KEEP,Official District
+Colombo,Colombo,DISTRICT,KEEP,Official District
+Galle,Galle,DISTRICT,KEEP,Official District
+Gampaha,Gampaha,DISTRICT,KEEP,Official District
+Hambantota,Hambantota,DISTRICT,KEEP,Official District
+Highland Paddy,Highland Paddy,AGRICULTURAL_REGION,REMOVE_FROM_FINAL,"Special agricultural/irrigation region, cannot join to standard district climate data"
+Jaffna,Jaffna,DISTRICT,KEEP,Official District
+Kalutara,Kalutara,DISTRICT,KEEP,Official District
+Kandy,Kandy,DISTRICT,KEEP,Official District
+Kegalle,Kegalle,DISTRICT,KEEP,Official District
+Kilinochchi,Kilinochchi,DISTRICT,KEEP,Official District
+Kurunegala,Kurunegala,DISTRICT,KEEP,Official District
+Mahaweli  'H',Mahaweli 'H',AGRICULTURAL_REGION,REMOVE_FROM_FINAL,Spelling variation of Mahaweli 'H'
+Mahaweli 'H',Mahaweli 'H',AGRICULTURAL_REGION,REMOVE_FROM_FINAL,"Special agricultural/irrigation region, cannot join to standard district climate data"
+Mahaweli'H',Mahaweli 'H',AGRICULTURAL_REGION,REMOVE_FROM_FINAL,Spelling variation of Mahaweli 'H'
+Mannar,Mannar,DISTRICT,KEEP,Official District
+Matale,Matale,DISTRICT,KEEP,Official District
+Matara,Matara,DISTRICT,KEEP,Official District
+Monaragala,Monaragala,DISTRICT,KEEP,Official District
+Mullaitivu,Mullaitivu,DISTRICT,KEEP,Official District
+Nuwara Eliya,Nuwara Eliya,DISTRICT,KEEP,Official District
+Polonnaruwa,Polonnaruwa,DISTRICT,KEEP,Official District
+Puttalam,Puttalam,DISTRICT,KEEP,Official District
+Ratnapura,Ratnapura,DISTRICT,KEEP,Official District
+Trincomalee,Trincomalee,DISTRICT,KEEP,Official District
+Udawalawe,Udawalawe,AGRICULTURAL_REGION,REMOVE_FROM_FINAL,"Special agricultural/irrigation region, cannot join to standard district climate data"
+Vavuniya,Vavuniya,DISTRICT,KEEP,Official District

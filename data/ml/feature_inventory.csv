@@ -1,0 +1,16 @@
+Feature,Category,Type
+district,Spatial,object
+season,Temporal,object
+year_numeric,Temporal,float64
+seasonal_rainfall_mm,Climate,float64
+mean_temperature_c,Climate,float64
+mean_max_temperature_c,Climate,float64
+mean_min_temperature_c,Climate,float64
+max_daily_rainfall_mm,Climate,float64
+rainy_days,Climate,float64
+rainfall_anomaly_mm,Climate,float64
+rainfall_anomaly_percent,Climate,float64
+temperature_anomaly_c,Climate,float64
+rainfall_deficit_flag,Climate,int64
+temperature_high_flag,Climate,int64
+sown_total,Agricultural (safe),float64

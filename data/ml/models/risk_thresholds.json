@@ -1,0 +1,8 @@
+{
+  "severe_threshold_pct": -20.2998,
+  "moderate_threshold_pct": -5.4313,
+  "baseline_method": "Rolling 5-year historical mean per district and season",
+  "source_dataset": "data/ml/train.csv",
+  "training_period": "1983-2012",
+  "note": "Do NOT recalculate using validation or test data"
+}
