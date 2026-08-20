@@ -4,7 +4,7 @@ An end-to-end Machine Learning platform and interactive geospatial dashboard des
 
 ---
 
-## 🌾 Overview
+##  Overview
 Sri Lankan paddy production is deeply vulnerable to climate variability, ranging from extreme monsoonal flooding to localized droughts. 
 
 This project aims to bridge the gap between historical agricultural records and modern satellite meteorology. By integrating datasets across spatial boundaries and decades of time, the platform trains machine learning models to identify exactly how rainfall and temperature anomalies impact harvest yields. 
@@ -13,7 +13,7 @@ The models are exposed through a production-ready **FastAPI** inference engine a
 
 ---
 
-## ✨ Key Features
+##  Key Features
 - **40-Year Temporal Analysis:** Integrated historical agricultural data (1979–2025) with NASA POWER daily climate data (1981–2025).
 - **Spatial Intelligence:** Complete coverage of all 25 Sri Lankan administrative districts with separate predictive tracking for the Maha and Yala harvesting seasons.
 - **Dual-Model Architecture:** 
@@ -24,7 +24,7 @@ The models are exposed through a production-ready **FastAPI** inference engine a
 
 ---
 
-## 🏗️ System Architecture
+##  System Architecture
 
 The project seamlessly moves from raw data processing into a production web application:
 
@@ -64,7 +64,7 @@ graph TD
 
 ---
 
-## 📊 Machine Learning Pipeline
+##  Machine Learning Pipeline
 
 ### 1. Yield Prediction
 - **Model:** Random Forest Regressor
@@ -80,7 +80,7 @@ Continuous models often fail to capture extreme "black swan" events. To solve th
 
 ---
 
-## 📁 Repository Structure & Documentation
+##  Repository Structure & Documentation
 
 For deep dives into the methodology, datasets, and codebase, please consult the `docs/` directory:
 
@@ -94,7 +94,7 @@ For deep dives into the methodology, datasets, and codebase, please consult the 
 
 ---
 
-## 🚀 Running the Dashboard Locally
+##  Running the Dashboard Locally
 
 The dashboard is split into two components. You must run both the backend and frontend simultaneously.
 
@@ -122,7 +122,7 @@ The application will be accessible at `http://localhost:5173`.
 
 ---
 
-## ⚠️ Important Limitations
+##  Important Limitations
 This system is an **Early Warning Indicator**, not a guaranteed crop-failure predictor. 
 - **Missing Human Intervention Data:** Satellites detect severe droughts, but they cannot detect if a farmer receives emergency water from a localized tank/reservoir. Therefore, the models will naturally flag false-positive severe risks when human mitigation saves a crop from a climate shock.
 - **Missing Biological Data:** Fertilizer bans, sudden pest outbreaks, or diseases are not represented in the meteorological dataset.
